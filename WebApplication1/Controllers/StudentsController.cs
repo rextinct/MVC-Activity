@@ -32,7 +32,7 @@ public class StudentsController : Controller
         if (!ModelState.IsValid) return View(input);
 
         _store.Add(new Student {
-            Name = input.Name, Email = input.Email
+            Name = input.Name.Trim(), Email = input.Email.Trim(), Section = input.Section.Trim()
         });
         return RedirectToAction(nameof(Index));
     }
