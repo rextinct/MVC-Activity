@@ -1,0 +1,12 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace WebApplication1.ViewModels;
+
+public class StudentCreateVm
+{
+    [Required, StringLength(80)]
+    public string Name { get; set; } = "";
+
+    [Required, EmailAddress]
+    public string Email { get; set; } = "";
+}
