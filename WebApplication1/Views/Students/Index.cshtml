@@ -3,13 +3,14 @@
 <h1>Students</h1>
 <a asp-action="Create">Add student</a>
 <ul>
-@foreach (var student in Model)
-{
-    <li>
-        <a asp-action="Details"
-           asp-route-id="@student.Id">
-            @student.Name
-        </a>
-    </li>
-}
+    @foreach (var student in Model)
+    {
+        <li>
+            <a asp-action="Details"
+               asp-route-id="@student.Id">
+                @student.Name
+            </a>
+            <span>(@student.Course)</span>
+        </li>
+    }
 </ul>
