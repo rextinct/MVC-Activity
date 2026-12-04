@@ -46,6 +46,7 @@ public class DemoStudentStore : IStudentStore
         => new Student
         {
             Id = student.Id,
+            Section = student.Section,
             Name = student.Name,
             Email = student.Email,
             Course = student.Course

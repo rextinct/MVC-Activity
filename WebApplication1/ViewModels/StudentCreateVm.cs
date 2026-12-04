@@ -7,6 +7,9 @@ public class StudentCreateVm
     [Required, StringLength(80)]
     public string Name { get; set; } = "";
 
+    [Required, StringLength(20)]
+    public string Section { get; set; } = "";
+
     [Required, EmailAddress]
     public string Email { get; set; } = "";
 
